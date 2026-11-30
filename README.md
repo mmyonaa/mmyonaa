@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
-- [Streamable HTTP — 끊긴 연결을 이벤트 ID로 이어 붙이기](https://mmyonaa.github.io/blog/2026-11-25-streamable-http-resumability/) — <sub>2026-11-25</sub>
-- [그리디 알고리즘 — 언제 최적이 보장되나](https://mmyonaa.github.io/blog/2026-11-24-greedy-intro/) — <sub>2026-11-24</sub>
-- [로지스틱 회귀 — 오즈비와 시그모이드](https://mmyonaa.github.io/blog/2026-11-23-logistic-regression-odds/) — <sub>2026-11-23</sub>
-- [사용자 인증 3요소와 OTP·생체인증 — 무엇을 아는가, 가졌는가, 그 자체인가](https://mmyonaa.github.io/blog/2026-11-22-user-auth-otp/) — <sub>2026-11-22</sub>
-- [MCP 서버 업그레이드 도구는 왜 보관됐나 — 최신 자동 추적 대신 버전 고정](https://mmyonaa.github.io/blog/2026-11-21-pin-mcp-server-versions/) — <sub>2026-11-21</sub>
+- [분석 과제 도출 — 하향식 접근과 상향식 접근](https://mmyonaa.github.io/blog/2026-11-30-analysis-task-topdown-bottomup/) — <sub>2026-11-30</sub>
+- [메시지 인증 코드 — MAC과 HMAC](https://mmyonaa.github.io/blog/2026-11-29-hmac-message-auth/) — <sub>2026-11-29</sub>
+- [MCP 파일 업로드 확장 초안: 바이트는 모델을 거치지 않는다](https://mmyonaa.github.io/blog/2026-11-28-mcp-file-uploads-extension/) — <sub>2026-11-28</sub>
+- [Drupal 설치 프로그램 RCE(CVE-2026-132165) — 남겨 둔 install.php가 공격 경로가 되다](https://mmyonaa.github.io/blog/2026-11-27-drupal-installer-rce-cve-2026-132165/) — <sub>2026-11-27</sub>
+- [데이터베이스 회복 기법 — REDO·UNDO·체크포인트](https://mmyonaa.github.io/blog/2026-11-26-db-recovery/) — <sub>2026-11-26</sub>
 <!-- posts:end -->
