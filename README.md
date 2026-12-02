@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [MCP Registry에 서버 등록하기 — server.json 쓰기](https://mmyonaa.github.io/blog/2026-12-02-mcp-registry-publish/) — <sub>2026-12-02</sub>
 - [분석 과제 도출 — 하향식 접근과 상향식 접근](https://mmyonaa.github.io/blog/2026-11-30-analysis-task-topdown-bottomup/) — <sub>2026-11-30</sub>
 - [메시지 인증 코드 — MAC과 HMAC](https://mmyonaa.github.io/blog/2026-11-29-hmac-message-auth/) — <sub>2026-11-29</sub>
 - [MCP 파일 업로드 확장 초안: 바이트는 모델을 거치지 않는다](https://mmyonaa.github.io/blog/2026-11-28-mcp-file-uploads-extension/) — <sub>2026-11-28</sub>
 - [Drupal 설치 프로그램 RCE(CVE-2026-132165) — 남겨 둔 install.php가 공격 경로가 되다](https://mmyonaa.github.io/blog/2026-11-27-drupal-installer-rce-cve-2026-132165/) — <sub>2026-11-27</sub>
-- [데이터베이스 회복 기법 — REDO·UNDO·체크포인트](https://mmyonaa.github.io/blog/2026-11-26-db-recovery/) — <sub>2026-11-26</sub>
 <!-- posts:end -->
