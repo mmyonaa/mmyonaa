@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [Java4Shell: JDK의 Base64 디코더 한 줄이 서비스 전체를 위험하게 만든 이유](https://mmyonaa.github.io/blog/2026-12-04-java4shell-openjdk-base64-avx512/) — <sub>2026-12-04</sub>
 - [시큐어 코딩 — 입력 검증부터 에러 처리까지](https://mmyonaa.github.io/blog/2026-12-03-secure-coding-guide/) — <sub>2026-12-03</sub>
 - [MCP Registry에 서버 등록하기 — server.json 쓰기](https://mmyonaa.github.io/blog/2026-12-02-mcp-registry-publish/) — <sub>2026-12-02</sub>
 - [분석 과제 도출 — 하향식 접근과 상향식 접근](https://mmyonaa.github.io/blog/2026-11-30-analysis-task-topdown-bottomup/) — <sub>2026-11-30</sub>
 - [메시지 인증 코드 — MAC과 HMAC](https://mmyonaa.github.io/blog/2026-11-29-hmac-message-auth/) — <sub>2026-11-29</sub>
-- [MCP 파일 업로드 확장 초안: 바이트는 모델을 거치지 않는다](https://mmyonaa.github.io/blog/2026-11-28-mcp-file-uploads-extension/) — <sub>2026-11-28</sub>
 <!-- posts:end -->
