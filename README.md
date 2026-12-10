@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [형상 관리 — 베이스라인과 변경 통제](https://mmyonaa.github.io/blog/2026-12-10-configuration-management/) — <sub>2026-12-10</sub>
 - [MCP 확장 협상: capabilities.extensions로 기능을 선택적으로 더하는 법](https://mmyonaa.github.io/blog/2026-12-09-mcp-extensions-negotiation/) — <sub>2026-12-09</sub>
 - [0/1 배낭 문제 — 물건을 한 번씩만 고르는 DP와 1차원 배열 역순 순회](https://mmyonaa.github.io/blog/2026-12-08-knapsack/) — <sub>2026-12-08</sub>
 - [차원 축소 — 주성분분석(PCA)은 무엇을 버리고 무엇을 남기나](https://mmyonaa.github.io/blog/2026-12-07-pca-dimension-reduction/) — <sub>2026-12-07</sub>
 - [포트 스캔 기법 — TCP 연결·SYN·스텔스 스캔은 응답으로 무엇을 판별하나](https://mmyonaa.github.io/blog/2026-12-06-port-scan-techniques/) — <sub>2026-12-06</sub>
-- [Microsoft agent-framework PyPI 탈취 사건: import 없이 실행된 .pth 인증정보 탈취기](https://mmyonaa.github.io/blog/2026-12-05-agent-framework-pypi-hijack-pth-stealer/) — <sub>2026-12-05</sub>
 <!-- posts:end -->
