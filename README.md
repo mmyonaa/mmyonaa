@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
-- [형상 관리 — 베이스라인과 변경 통제](https://mmyonaa.github.io/blog/2026-12-10-configuration-management/) — <sub>2026-12-10</sub>
-- [MCP 확장 협상: capabilities.extensions로 기능을 선택적으로 더하는 법](https://mmyonaa.github.io/blog/2026-12-09-mcp-extensions-negotiation/) — <sub>2026-12-09</sub>
-- [0/1 배낭 문제 — 물건을 한 번씩만 고르는 DP와 1차원 배열 역순 순회](https://mmyonaa.github.io/blog/2026-12-08-knapsack/) — <sub>2026-12-08</sub>
-- [차원 축소 — 주성분분석(PCA)은 무엇을 버리고 무엇을 남기나](https://mmyonaa.github.io/blog/2026-12-07-pca-dimension-reduction/) — <sub>2026-12-07</sub>
-- [포트 스캔 기법 — TCP 연결·SYN·스텔스 스캔은 응답으로 무엇을 판별하나](https://mmyonaa.github.io/blog/2026-12-06-port-scan-techniques/) — <sub>2026-12-06</sub>
+- [유니온 파인드 — 두 원소가 같은 집합인지 거의 O(1)에 답하기](https://mmyonaa.github.io/blog/2026-12-15-union-find/) — <sub>2026-12-15</sub>
+- [의사결정나무 — 지니 불순도·엔트로피와 가지치기](https://mmyonaa.github.io/blog/2026-12-14-decision-tree-impurity/) — <sub>2026-12-14</sub>
+- [업무연속성 — BCP·DRP와 RTO·RPO는 무엇을 정하나](https://mmyonaa.github.io/blog/2026-12-13-bcp-drp/) — <sub>2026-12-13</sub>
+- [MCP 스펙이 12월에 안 나온 이유 — SEP-3398이 정한 6개월 릴리스 주기](https://mmyonaa.github.io/blog/2026-12-12-mcp-release-cycle-sep-3398/) — <sub>2026-12-12</sub>
+- [2026년 12월 패치 화요일 — 업데이트를 설치해도 닫히지 않는 제로데이 두 건](https://mmyonaa.github.io/blog/2026-12-11-patch-tuesday-december-2026-exchange-apim/) — <sub>2026-12-11</sub>
 <!-- posts:end -->
