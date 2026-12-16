@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [MCP Tasks 확장 — 오래 걸리는 작업을 작업 객체로 다루기](https://mmyonaa.github.io/blog/2026-12-16-mcp-tasks-extension/) — <sub>2026-12-16</sub>
 - [유니온 파인드 — 두 원소가 같은 집합인지 거의 O(1)에 답하기](https://mmyonaa.github.io/blog/2026-12-15-union-find/) — <sub>2026-12-15</sub>
 - [의사결정나무 — 지니 불순도·엔트로피와 가지치기](https://mmyonaa.github.io/blog/2026-12-14-decision-tree-impurity/) — <sub>2026-12-14</sub>
 - [업무연속성 — BCP·DRP와 RTO·RPO는 무엇을 정하나](https://mmyonaa.github.io/blog/2026-12-13-bcp-drp/) — <sub>2026-12-13</sub>
 - [MCP 스펙이 12월에 안 나온 이유 — SEP-3398이 정한 6개월 릴리스 주기](https://mmyonaa.github.io/blog/2026-12-12-mcp-release-cycle-sep-3398/) — <sub>2026-12-12</sub>
-- [2026년 12월 패치 화요일 — 업데이트를 설치해도 닫히지 않는 제로데이 두 건](https://mmyonaa.github.io/blog/2026-12-11-patch-tuesday-december-2026-exchange-apim/) — <sub>2026-12-11</sub>
 <!-- posts:end -->
