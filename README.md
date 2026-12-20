@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [세션·쿠키 보안과 세션 하이재킹 — 로그인 상태를 훔치는 법과 막는 법](https://mmyonaa.github.io/blog/2026-12-20-session-hijacking/) — <sub>2026-12-20</sub>
 - [Skills over MCP — 서버가 도구와 함께 사용 설명서를 배포한다](https://mmyonaa.github.io/blog/2026-12-19-skills-over-mcp-beta/) — <sub>2026-12-19</sub>
 - [PHP 12월 보안 릴리스 — 이스케이프가 문자셋 앞에서 무너질 때](https://mmyonaa.github.io/blog/2026-12-18-php-dec-2026-charset-escape-bypass/) — <sub>2026-12-18</sub>
 - [파일 시스템 구조 — i-node와 FAT](https://mmyonaa.github.io/blog/2026-12-17-file-system-structure/) — <sub>2026-12-17</sub>
 - [MCP Tasks 확장 — 오래 걸리는 작업을 작업 객체로 다루기](https://mmyonaa.github.io/blog/2026-12-16-mcp-tasks-extension/) — <sub>2026-12-16</sub>
-- [유니온 파인드 — 두 원소가 같은 집합인지 거의 O(1)에 답하기](https://mmyonaa.github.io/blog/2026-12-15-union-find/) — <sub>2026-12-15</sub>
 <!-- posts:end -->
