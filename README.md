@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [에이전트 루프 직접 구현하기 — tool_use에서 tool_result까지](https://mmyonaa.github.io/blog/2026-12-23-agent-loop-tool-use/) — <sub>2026-12-23</sub>
 - [해시 테이블은 어떻게 O(1)로 찾나](https://mmyonaa.github.io/blog/2026-12-22-hash-table/) — <sub>2026-12-22</sub>
 - [회귀 모형 평가 — RMSE·MAE·결정계수](https://mmyonaa.github.io/blog/2026-12-21-regression-eval-metrics/) — <sub>2026-12-21</sub>
 - [세션·쿠키 보안과 세션 하이재킹 — 로그인 상태를 훔치는 법과 막는 법](https://mmyonaa.github.io/blog/2026-12-20-session-hijacking/) — <sub>2026-12-20</sub>
 - [Skills over MCP — 서버가 도구와 함께 사용 설명서를 배포한다](https://mmyonaa.github.io/blog/2026-12-19-skills-over-mcp-beta/) — <sub>2026-12-19</sub>
-- [PHP 12월 보안 릴리스 — 이스케이프가 문자셋 앞에서 무너질 때](https://mmyonaa.github.io/blog/2026-12-18-php-dec-2026-charset-escape-bypass/) — <sub>2026-12-18</sub>
 <!-- posts:end -->
