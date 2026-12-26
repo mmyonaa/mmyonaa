@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [Next.js 12월 보안 릴리스 — 버전을 올리고, 미들웨어에 맡긴 권한 검사를 옮겨라](https://mmyonaa.github.io/blog/2026-12-26-nextjs-december-2026-security-release/) — <sub>2026-12-26</sub>
 - [개인정보보호법 핵심 — 수집·이용·제공·파기](https://mmyonaa.github.io/blog/2026-12-25-personal-info-act/) — <sub>2026-12-25</sub>
 - [스케일링 — 표준화와 정규화는 어디서 갈리나](https://mmyonaa.github.io/blog/2026-12-24-feature-scaling/) — <sub>2026-12-24</sub>
 - [에이전트 루프 직접 구현하기 — tool_use에서 tool_result까지](https://mmyonaa.github.io/blog/2026-12-23-agent-loop-tool-use/) — <sub>2026-12-23</sub>
 - [해시 테이블은 어떻게 O(1)로 찾나](https://mmyonaa.github.io/blog/2026-12-22-hash-table/) — <sub>2026-12-22</sub>
-- [회귀 모형 평가 — RMSE·MAE·결정계수](https://mmyonaa.github.io/blog/2026-12-21-regression-eval-metrics/) — <sub>2026-12-21</sub>
 <!-- posts:end -->
