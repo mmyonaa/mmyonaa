@@ -53,9 +53,9 @@
 ## 최근 글
 
 <!-- posts:start -->
+- [에이전트의 도구 재호출과 멱등성 — 응답이 없어도 실행은 됐을 수 있다](https://mmyonaa.github.io/blog/2027-01-02-tool-call-retry-idempotency/) — <sub>2027-01-02</sub>
 - [배열 vs 연결 리스트 — 삽입이 O(1)이라는 말의 조건](https://mmyonaa.github.io/blog/2027-01-01-array-vs-linked-list/) — <sub>2027-01-01</sub>
 - [분산 저장과 처리 — HDFS와 맵리듀스](https://mmyonaa.github.io/blog/2026-12-31-hdfs-mapreduce/) — <sub>2026-12-31</sub>
 - [전자우편 보안 — PGP와 S/MIME은 무엇을 어떻게 지키나](https://mmyonaa.github.io/blog/2026-12-30-email-security-pgp-smime/) — <sub>2026-12-30</sub>
 - [소프트웨어 아키텍처 패턴 — 레이어·MVC·파이프-필터](https://mmyonaa.github.io/blog/2026-12-29-architecture-patterns/) — <sub>2026-12-29</sub>
-- [MCP Events — 묻지 않아도 서버가 에이전트를 깨운다](https://mmyonaa.github.io/blog/2026-12-28-mcp-events-extension/) — <sub>2026-12-28</sub>
 <!-- posts:end -->
